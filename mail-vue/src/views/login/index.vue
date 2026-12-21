@@ -13,6 +13,7 @@
     <div v-else :style="background"></div>
     <div class="form-wrapper">
       <div class="container">
+        <img src="/mail-pwa.png?v=2" alt="CZWW" style="width:64px;height:64px;margin-bottom:12px">
         <span class="form-title">{{ settingStore.settings.title }}</span>
         <span class="form-desc" v-if="show === 'login'">{{ $t('loginTitle') }}</span>
         <span class="form-desc" v-else>{{ $t('regTitle') }}</span>
